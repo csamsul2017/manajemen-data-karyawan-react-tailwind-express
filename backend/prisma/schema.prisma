@@ -1,0 +1,15 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Karyawan {
+  id      String @id @default(uuid())
+  nik     String @unique
+  nama    String
+  jabatan String
+  email   String @unique
+}
